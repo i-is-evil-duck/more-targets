@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "taczmoretargets:block/hardened_one_block_target"
+    }
+  }
+}

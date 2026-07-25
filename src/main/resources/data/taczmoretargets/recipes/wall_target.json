@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "TII"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "T": {
+      "item": "tacz:target"
+    }
+  },
+  "result": {
+    "id": "taczmoretargets:wall_target",
+    "count": 1
+  }
+}

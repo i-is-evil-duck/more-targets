@@ -13,6 +13,9 @@
 *.tar.gz
 *.rar
 
+# Include dependency jars in libs/
+!libs/*.jar
+
 # virtual machine crash logs
 hs_err_pid*
 replay_pid*
