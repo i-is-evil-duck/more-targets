@@ -10,8 +10,5 @@ public class MoreTargetsConfig {
     public static final ForgeConfigSpec.IntValue RESET_TICKS = BUILDER
             .comment("Ticks before a knocked-down target resets")
             .defineInRange("resetTicks", 100, 20, 600);
-    public static final ForgeConfigSpec.IntValue HOSTAGE_PENALTY_SCORE = BUILDER
-            .comment("Score penalty for hitting a hostage target")
-            .defineInRange("hostagePenaltyScore", 5, 0, 100);
     public static final ForgeConfigSpec SPEC = BUILDER.build();
 }

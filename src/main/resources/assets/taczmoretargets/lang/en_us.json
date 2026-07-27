@@ -1,15 +1,8 @@
 {
-  "block.taczmoretargets.combat_dummy": "Combat Dummy",
-  "block.taczmoretargets.hardened_combat_dummy": "Hardened Combat Dummy",
-  "block.taczmoretargets.hardened_hostage_target": "Hardened Hostage Target",
   "block.taczmoretargets.hardened_one_block_target": "Hardened Target Stand",
   "block.taczmoretargets.hardened_wall_target": "Hardened Wall Target",
-  "block.taczmoretargets.hostage_target": "Hostage Target",
-  "block.taczmoretargets.indestructible_combat_dummy": "Indestructible Combat Dummy",
-  "block.taczmoretargets.indestructible_hostage_target": "Indestructible Hostage Target",
   "block.taczmoretargets.indestructible_one_block_target": "Indestructible Target Stand",
   "block.taczmoretargets.indestructible_wall_target": "Indestructible Wall Target",
   "block.taczmoretargets.one_block_target": "Target Stand",
-  "block.taczmoretargets.wall_target": "Wall Target",
-  "itemGroup.taczmoretargets": "TACZ More Targets"
+  "block.taczmoretargets.wall_target": "Wall Target"
 }
